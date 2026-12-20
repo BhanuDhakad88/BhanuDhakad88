@@ -59,7 +59,7 @@ Tech Stack: Python, FastAPI, HTML, CSS, JavaScript, Groq API, Docker.
 
 - GitHub: [@BhanuDhakad88](https://github.com/BhanuDhakad88)
 - LinkedIn: [Bhanu Dhakad](https://www.linkedin.com/in/bhanu-dhakad-602103374/)
-- Instagram: [@vionixcodingschool](https://www.instagram.com/vionixcodingschool/)
+
 
 ---
 
